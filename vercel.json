@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install --include=dev",
+  "crons": [
+    {
+      "path": "/api/gtip/sync",
+      "schedule": "0 6,12,18 * * *"
+    }
+  ]
+}
